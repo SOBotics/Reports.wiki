@@ -34,7 +34,7 @@ Example JSON:
 {
     "appName": "My Amazing App v2",
     "appURL": "http://google.com",
-    "expiresAt": "2019-02-02T19:34:00.0000000Z",
+    "expiresAt": "2019-02-02T19:34:00Z",
     "fields": [
         [{
                 "id": "link",
