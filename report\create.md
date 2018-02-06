@@ -10,7 +10,7 @@ Your request can contain the following data (fields in bold are required):
 
  - **`appName`** *string*: The name of your app.
  - `appURL` *string*: A url pointing to your app's website.
- - `expiresAt` *string*: The full  ISO 8601 formatted date and time of when you would like your report to be deleted.
+ - `expiresAt` *string*: The ISO 8601 formatted date and time of when you would like your report to be deleted.
  - **`fields`** `object`: An array of an array of `field` objects.
 
 `field` objects can contain the following data:
