@@ -10,7 +10,7 @@ Your request can contain the following data (fields in bold are required):
 
  - **`appName`** *string*: The name of your app.
  - `appURL` *string*: A url pointing to your app's website.
- - `expiresAt` *string*: The full ISO formatted date and time of when you would like your report to be deleted.
+ - `expiresAt` *string*: The full  ISO 8601 formatted date and time of when you would like your report to be deleted.
  - **`fields`** `object`: An array of an array of `field` objects.
 
 `field` objects can contain the following data:
@@ -24,7 +24,7 @@ The `type` field tells the API that the `field` object contains special data whi
 
  - `answers`: This type of field will change colour if the associated question has an accepted answer. The field's `value` must start with an `A` (case-insensitive) to indicate that an answer has been accepted followed by the total number of answers. Example: `A5` tells us there are 5 answers, one of which is accepted. `2` indicates that there are 2 answers in total, neither are accepted.
 
- - `date` This type of field will display how far away the specified date is. The field's `value` must be in unix epoch format.
+ - `date` This type of field will display how far away the specified date is. The field's `value` must conform to the ISO 8601 format.
 
  - `link` This type of field will be displayed as a link. The data must be a URL. A `record` can only contain one link field.
 
