@@ -11,11 +11,7 @@ Your request can contain the following data (fields in bold are required):
  - **`appName`** *string*: The name of your app.
  - `appURL` *string*: A url pointing to your app's website.
  - `expiresAt` *string*: The full ISO formatted date and time of when you would like your report to be deleted.
- - **`records`** `object`: An array of `record` objects.
-
-`record` objects can contain the follow data:
-
- - **`fields`** *object*: An array of `field` objects.
+ - **`fields`** `object`: An array of an array of `field` objects.
 
 `field` objects can contain the following data:
 
@@ -39,70 +35,61 @@ Example JSON:
     "appName": "My Amazing App v2",
     "appURL": "http://google.com",
     "expiresAt": "2019-02-02T19:34:00.0000000Z",
-    "records": [
-        {
-            "fields": [
-                {
-                    "id": "link",
-                    "name": "This is some text, blah blah blah",
-                    "value": "http://google.com",
-                    "type": "link"
-                },
-                {
-                    "id": "answers",
-                    "name": "Answers",
-                    "value": "a3",
-                    "type": "answers"
-                },
-                {
-                    "id": "score",
-                    "name": "Crapiness",
-                    "value": "5/10"
-                }
-            ]
-        },
-        {
-            "fields": [
-                {
-                    "id": "link",
-                    "name": "This is more text",
-                    "value": "http://google.com",
-                    "type": "link"
-                },
-                {
-                    "id": "answers",
-                    "name": "Answers",
-                    "value": "5",
-                    "type": "answers"
-                },
-                {
-                    "id": "score",
-                    "name": "Crapiness",
-                    "value": "3/10"
-                }
-            ]
-        },
-        {
-            "fields": [
-                {
-                    "id": "link",
-                    "name": "This is even more text, wow!",
-                    "value": "http://google.com",
-                    "type": "link"
-                },
-                {
-                    "id": "answers",
-                    "name": "Answers",
-                    "value": "a1",
-                    "type": "answers"
-                },
-                {
-                    "id": "score",
-                    "name": "Crapiness",
-                    "value": "11/10"
-                }
-            ]
-        }
+    "fields": [
+        [{
+                "id": "link",
+                "name": "This is some text, blah blah blah",
+                "value": "http://google.com",
+                "type": "link"
+            },
+            {
+                "id": "answers",
+                "name": "Answers",
+                "value": "a3",
+                "type": "answers"
+            },
+            {
+                "id": "score",
+                "name": "Crapiness",
+                "value": "5/10"
+            }
+        ],
+        [{
+                "id": "link",
+                "name": "This is more text",
+                "value": "http://google.com",
+                "type": "link"
+            },
+            {
+                "id": "answers",
+                "name": "Answers",
+                "value": "5",
+                "type": "answers"
+            },
+            {
+                "id": "score",
+                "name": "Crapiness",
+                "value": "3/10"
+            }
+        ],
+        [{
+                "id": "link",
+                "name": "This is even more text, wow!",
+                "value": "http://google.com",
+                "type": "link"
+            },
+            {
+                "id": "answers",
+                "name": "Answers",
+                "value": "a1",
+                "type": "answers"
+            },
+            {
+                "id": "score",
+                "name": "Crapiness",
+                "value": "11/10"
+            }
+        ]
     ]
 }
 ```
