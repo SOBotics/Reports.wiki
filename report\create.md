@@ -32,49 +32,37 @@ Example JSON:
 
 ```json
 {
-    "appName": "My Amazing App v2",
+    "appName": "My Awesome App",
     "appURL": "http://google.com",
     "expiresAt": "2019-02-02T19:34:00Z",
     "fields": [
         [{
                 "id": "link",
-                "name": "This is some text, blah blah blah",
+                "name": "This is some text",
                 "value": "http://google.com",
                 "type": "link"
             },
             {
                 "id": "answers",
                 "name": "Answers",
-                "value": "a3",
+                "value": "a7",
                 "type": "answers"
             },
             {
+                "id": "revDate",
+                "name": "Review scheduled",
+                "value": "2018-02-06T14:55:00Z",
+                "type": "date"
+            },
+            {
                 "id": "score",
-                "name": "Crapiness",
-                "value": "5/10"
+                "name": "Quality score",
+                "value": "2"
             }
         ],
         [{
                 "id": "link",
-                "name": "This is more text",
-                "value": "http://google.com",
-                "type": "link"
-            },
-            {
-                "id": "answers",
-                "name": "Answers",
-                "value": "5",
-                "type": "answers"
-            },
-            {
-                "id": "score",
-                "name": "Crapiness",
-                "value": "3/10"
-            }
-        ],
-        [{
-                "id": "link",
-                "name": "This is even more text, wow!",
+                "name": "This is some more text",
                 "value": "http://google.com",
                 "type": "link"
             },
@@ -85,22 +73,52 @@ Example JSON:
                 "type": "answers"
             },
             {
+                "id": "revDate",
+                "name": "Review scheduled",
+                "value": "2018-01-02T19:34:00Z",
+                "type": "date"
+            },
+            {
                 "id": "score",
-                "name": "Crapiness",
-                "value": "11/10"
+                "name": "Quality score",
+                "value": "5"
+            }
+        ],
+        [{
+                "id": "link",
+                "name": "Blah blah blah blah blah blah blah blah blah blah",
+                "value": "http://google.com",
+                "type": "link"
+            },
+            {
+                "id": "answers",
+                "name": "Answers",
+                "value": "4",
+                "type": "answers"
+            },
+            {
+                "id": "revDate",
+                "name": "Review scheduled",
+                "value": "2018-03-04T19:34:00Z",
+                "type": "date"
+            },
+            {
+                "id": "score",
+                "name": "Quality score",
+                "value": "8"
             }
         ]
     ]
 }
 ```
 
-Which will then produce [this](https://i.imgur.com/OvmUvv6.png) report.
+Which will then produce [this](https://i.imgur.com/HF5faIn.png) report.
 
 ## Response
 If your request is successful, you'll receive the URL of the newly created report.
 
 ```json
 {
-    "reportURL": "http://reports.sobotics.org/r/EvmEHl"
+    "reportURL": "http://localhost:3833/r/22CVxw"
 }
 ```
